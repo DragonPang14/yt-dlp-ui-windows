@@ -60,9 +60,9 @@
    - [Chrome 应用商店](https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg)
    - [Firefox 附加组件](https://addons.mozilla.org/en-US/firefox/addon/editthiscookie/)
 3. 访问 YouTube 网站
-4. 点击扩展图标，选择「Export」导出完整 Cookie
-5. 复制导出的 SSID 字符串
-6. 粘贴到工具的 Cookie 输入框中
+4. 选择扩展图标，点击设置-选项，选择导出Cookie文件格式为Netscape
+5. 点击扩展图标，选择「Export」导出完整 Cookie
+6. 选择cookie手动上传刚才的导出Cookie文件
 
 ### 注意事项
 
